@@ -1,144 +1,158 @@
-# Confidential Persona
+# Confidential Assessment
 
-A privacy-preserving personality quiz application built on blockchain technology using Fully Homomorphic Encryption (FHE). Users can take a personality assessment where their answers remain completely encrypted on-chain, and only they can decrypt and view their personality analysis.
+A blockchain-powered evaluation platform that leverages Fully Homomorphic Encryption (FHE) to enable private and secure assessments. Participants can complete evaluations where their responses are encrypted on-chain, ensuring only they can decrypt and access their personalized results.
 
-## 🎯 Project Overview
+## 🌟 Overview
 
-Confidential Persona is a decentralized application (dApp) that demonstrates the power of Fully Homomorphic Encryption in protecting user privacy while maintaining on-chain transparency. The application allows users to:
+Confidential Assessment is a decentralized platform showcasing how Fully Homomorphic Encryption can protect user privacy in blockchain applications. The system enables users to:
 
-1. Complete a 5-question personality assessment
-2. Submit encrypted answers directly to the blockchain
-3. Decrypt their results client-side to reveal personality traits
-4. Maintain complete privacy - no one else can see the raw answers
+1. Participate in encrypted evaluations directly on the blockchain
+2. Submit assessment responses that remain fully encrypted during storage
+3. Decrypt their evaluation results independently using their private keys
+4. Maintain absolute confidentiality - responses are never visible in plaintext
 
-### Key Features
+### Core Capabilities
 
-- **Complete Privacy**: All quiz answers are encrypted using Zama's FHEVM before being stored on-chain
-- **User-Controlled Decryption**: Only the user who submitted answers can decrypt their results
-- **On-Chain Storage**: Encrypted data is permanently stored on Ethereum blockchain
-- **Personality Analysis**: Algorithmic analysis categorizes users into personality traits based on their answers
-- **Web3 Integration**: Seamless wallet connection using RainbowKit and WalletConnect
-- **Modern UI**: Clean, responsive React interface without heavy CSS frameworks
+- **End-to-End Encryption**: All assessment responses are encrypted using Zama's FHEVM before blockchain submission
+- **Private Key Decryption**: Only assessment participants can decrypt their own results
+- **Immutable Records**: Encrypted data is stored permanently on Ethereum blockchain
+- **Automated Analysis**: On-chain algorithms process encrypted responses to generate trait assessments
+- **Web3 Native**: Integrated wallet connection via RainbowKit and WalletConnect protocols
+- **Streamlined Interface**: Elegant React-based UI with minimal dependencies
 
-## 🚀 Advantages
+## 💡 Why Choose Confidential Assessment
 
-### Privacy-First Design
-- **Zero Knowledge**: Quiz responses are encrypted before leaving the user's browser
-- **No Central Database**: No server stores plaintext answers - everything is on-chain and encrypted
-- **Self-Sovereign Identity**: Users maintain full control over their personality data
+### Privacy Protection
 
-### Technical Excellence
-- **Cutting-Edge Cryptography**: Utilizes Zama's FHEVM for homomorphic encryption
-- **Immutable Records**: Blockchain storage ensures answers cannot be tampered with
-- **Type Safety**: Full TypeScript implementation across smart contracts and frontend
-- **Battle-Tested Framework**: Built on Hardhat with comprehensive test coverage
+- **Client-Side Encryption**: Responses are encrypted in the browser before transmission
+- **No Plaintext Storage**: No server ever sees unencrypted data - all data exists only in encrypted form on-chain
+- **User Sovereignty**: Participants maintain complete ownership and control over their assessment data
 
-### User Experience
-- **Simple Interface**: Intuitive quiz flow with clear visual feedback
-- **Fast Transactions**: Batch submission of all answers in a single transaction
-- **Real-Time Status**: Live feedback on submission and decryption progress
-- **Mobile Responsive**: Works seamlessly across desktop and mobile devices
+### Advanced Technology
 
-## 🛠️ Technology Stack
+- **State-of-the-Art Cryptography**: Built on Zama's FHEVM for homomorphic encryption capabilities
+- **Tamper-Proof Records**: Blockchain immutability ensures data integrity
+- **Type-Safe Implementation**: Comprehensive TypeScript coverage for contracts and frontend
+- **Enterprise-Grade Framework**: Hardhat-based development with extensive testing infrastructure
 
-### Smart Contracts
-- **Solidity**: ^0.8.24 - Smart contract programming language
-- **Hardhat**: Development environment for Ethereum
-- **FHEVM by Zama**: Fully Homomorphic Encryption for Ethereum Virtual Machine
-  - `@fhevm/solidity`: ^0.8.0 - FHE library for Solidity
-  - `@fhevm/hardhat-plugin`: Development and testing tools
-  - `@zama-fhe/oracle-solidity`: Oracle integration
-- **Hardhat Deploy**: Deployment management system
-- **TypeChain**: TypeScript bindings for Ethereum smart contracts
-- **Ethers.js**: v6.15.0 - Ethereum library for contract interaction
+### Superior Experience
 
-### Frontend
-- **React**: 19.1.1 - UI component library
-- **Vite**: 7.1.6 - Next-generation frontend tooling
-- **TypeScript**: 5.8.3 - Type-safe JavaScript
-- **Wagmi**: 2.17.0 - React hooks for Ethereum
-- **Viem**: 2.37.6 - TypeScript interface for Ethereum
-- **RainbowKit**: 2.2.8 - Wallet connection UI
-- **@zama-fhe/relayer-sdk**: ^0.2.0 - Client-side encryption/decryption
-- **@tanstack/react-query**: 5.89.0 - Server state management
+- **Intuitive Design**: Clear workflow with visual indicators and progress tracking
+- **Efficient Transactions**: All responses submitted in one optimized transaction
+- **Live Updates**: Real-time feedback during submission and decryption processes
+- **Cross-Platform**: Fully responsive design for desktop and mobile environments
 
-### Development Tools
-- **ESLint**: Code quality and consistency
-- **Prettier**: Code formatting
-- **Solhint**: Solidity linting
-- **Mocha & Chai**: Testing framework
-- **Hardhat Gas Reporter**: Gas usage analysis
-- **Hardhat Verify**: Contract verification on Etherscan
+## 🔨 Technical Architecture
 
-### Blockchain Networks
-- **Local Development**: Hardhat Network with FHEVM mock
-- **Testnet**: Sepolia (Ethereum test network)
-- **Mainnet Ready**: Configuration supports production deployment
+### Smart Contract Layer
 
-### Infrastructure
-- **Infura**: Ethereum node provider
-- **Etherscan**: Contract verification and explorer
-- **IPFS Ready**: Architecture supports decentralized frontend hosting
+- **Solidity**: ^0.8.24 - Ethereum smart contract language
+- **Hardhat**: Complete Ethereum development environment
+- **FHEVM by Zama**: Fully Homomorphic Encryption for EVM
+  - `@fhevm/solidity`: ^0.8.0 - FHE Solidity integration
+  - `@fhevm/hardhat-plugin`: Development and testing utilities
+  - `@zama-fhe/oracle-solidity`: Oracle connectivity
+- **Hardhat Deploy**: Automated deployment management
+- **TypeChain**: TypeScript type generation for smart contracts
+- **Ethers.js**: v6.15.0 - Ethereum interaction library
 
-## 🔧 Problems Solved
+### Frontend Layer
 
-### 1. **On-Chain Privacy Paradox**
-**Problem**: Traditional blockchain transactions are public, making it impossible to store sensitive personal data like personality assessments without exposing it.
+- **React**: 19.1.1 - Component-based UI framework
+- **Vite**: 7.1.6 - Modern build tooling and dev server
+- **TypeScript**: 5.8.3 - Type-safe development
+- **Wagmi**: 2.17.0 - React Ethereum hooks
+- **Viem**: 2.37.6 - TypeScript Ethereum toolkit
+- **RainbowKit**: 2.2.8 - Wallet connection interface
+- **@zama-fhe/relayer-sdk**: ^0.2.0 - Client-side encryption/decryption SDK
+- **@tanstack/react-query**: 5.89.0 - Async state management
 
-**Solution**: FHEVM encryption allows data to be stored on-chain while remaining completely confidential. Users submit encrypted answers that cannot be decrypted by anyone except the data owner.
+### Development Infrastructure
 
-### 2. **Data Ownership & Control**
-**Problem**: Centralized personality quiz platforms own and monetize user data without user control or transparency.
+- **ESLint**: Code quality enforcement
+- **Prettier**: Automated code formatting
+- **Solhint**: Solidity code analysis
+- **Mocha & Chai**: Comprehensive testing suite
+- **Hardhat Gas Reporter**: Transaction cost analysis
+- **Hardhat Verify**: Automated contract verification
 
-**Solution**: Users own their encrypted data stored on blockchain. They control who can access it (currently only themselves) and can prove their personality traits without revealing raw answers.
+### Network Configuration
 
-### 3. **Trust in Analysis**
-**Problem**: Users must trust centralized services to handle their data correctly and not manipulate results.
+- **Local Development**: Hardhat Network with FHEVM simulation
+- **Test Environment**: Sepolia test network
+- **Production Ready**: Full configuration for mainnet deployment
 
-**Solution**: Smart contracts provide transparent, immutable logic. The personality analysis algorithm is on-chain and auditable, ensuring consistent and fair evaluation.
+### Supporting Services
 
-### 4. **Data Persistence & Portability**
-**Problem**: Quiz results stored in traditional databases can be lost, deleted, or become inaccessible when services shut down.
+- **Infura**: Ethereum node infrastructure
+- **Etherscan**: Contract verification and block explorer
+- **Decentralized Hosting**: Architecture supports IPFS deployment
 
-**Solution**: Blockchain storage ensures permanent, decentralized persistence. Users can access their results from any interface that implements the protocol.
+## 🎯 Key Challenges Addressed
 
-### 5. **Secure Multi-Party Computation Foundation**
-**Problem**: Future applications might need to perform analysis on encrypted data (e.g., aggregate statistics) without decryption.
+### 1. **Blockchain Privacy Limitations**
 
-**Solution**: FHEVM's homomorphic encryption properties enable computation on encrypted data, setting the foundation for privacy-preserving analytics.
+**The Challenge**: Traditional blockchains expose all transaction data publicly, preventing confidential assessment storage.
 
-### 6. **Web3 Identity Integration**
-**Problem**: Traditional authentication systems require centralized identity management.
+**Our Approach**: FHEVM encryption enables on-chain data storage while maintaining complete confidentiality. Responses are encrypted such that only the data owner can decrypt them.
 
-**Solution**: Wallet-based authentication provides self-sovereign identity. Users connect their Ethereum wallet to participate - no passwords, no centralized accounts.
+### 2. **User Data Control**
 
-## 📁 Project Structure
+**The Challenge**: Centralized assessment platforms control and monetize user data without participant consent or transparency.
+
+**Our Approach**: Participants own their encrypted blockchain data. They control access permissions and can demonstrate assessment results without revealing underlying responses.
+
+### 3. **Transparent Evaluation Logic**
+
+**The Challenge**: Users must rely on centralized services to process data correctly and prevent result manipulation.
+
+**Our Approach**: Smart contracts provide verifiable, immutable evaluation logic. The assessment algorithm is on-chain and auditable, guaranteeing consistent and unbiased processing.
+
+### 4. **Long-Term Data Availability**
+
+**The Challenge**: Traditional database-stored results can disappear when services shut down or data is deleted.
+
+**Our Approach**: Blockchain storage provides permanent, decentralized persistence. Participants can access results through any compatible interface implementing the protocol.
+
+### 5. **Encrypted Computation Foundation**
+
+**The Challenge**: Future applications may need to analyze encrypted data (e.g., aggregate statistics) without decryption.
+
+**Our Approach**: FHEVM's homomorphic properties enable computation on encrypted data, establishing the foundation for privacy-preserving data analytics.
+
+### 6. **Decentralized Identity**
+
+**The Challenge**: Traditional authentication requires centralized identity management systems.
+
+**Our Approach**: Wallet-based authentication enables self-sovereign identity. Participants connect Ethereum wallets - no passwords or centralized accounts required.
+
+## 📂 Repository Structure
 
 ```
 ConfidentialPersona/
 ├── contracts/                    # Solidity smart contracts
-│   ├── ConfidentialPersona.sol   # Main quiz contract with FHE
-│   └── FHECounter.sol            # Example FHE contract
-├── deploy/                       # Deployment scripts
-│   └── deploy.ts                 # Hardhat-deploy configuration
-├── test/                         # Contract test suites
-│   ├── ConfidentialPersona.ts    # Quiz contract tests
+│   ├── ConfidentialPersona.sol   # Main assessment contract with FHE
+│   └── FHECounter.sol            # Reference FHE contract
+├── deploy/                       # Deployment automation
+│   └── deploy.ts                 # Hardhat-deploy setup
+├── test/                         # Test suites
+│   ├── ConfidentialPersona.ts    # Assessment contract tests
 │   ├── FHECounter.ts             # Counter tests (local)
 │   └── FHECounterSepolia.ts      # Counter tests (testnet)
 ├── tasks/                        # Custom Hardhat tasks
 ├── frontend/                     # React application
 │   ├── src/
 │   │   ├── components/           # React components
-│   │   │   ├── PersonaApp.tsx    # Main app container
-│   │   │   ├── Quiz.tsx          # Quiz interface
-│   │   │   ├── Results.tsx       # Results & decryption
-│   │   │   └── Header.tsx        # Navigation header
+│   │   │   ├── PersonaApp.tsx    # Main application container
+│   │   │   ├── Quiz.tsx          # Assessment interface
+│   │   │   ├── Results.tsx       # Results display & decryption
+│   │   │   └── Header.tsx        # Navigation component
 │   │   ├── hooks/                # Custom React hooks
 │   │   │   ├── useZamaInstance.ts    # FHE instance management
 │   │   │   └── useEthersSigner.ts    # Ethers.js signer adapter
 │   │   ├── config/               # Configuration files
 │   │   │   └── contracts.ts      # Contract addresses & ABIs
-│   │   ├── App.tsx               # App root
+│   │   ├── App.tsx               # Application root
 │   │   └── main.tsx              # Entry point
 │   ├── index.html                # HTML template
 │   ├── package.json              # Frontend dependencies
@@ -146,29 +160,29 @@ ConfidentialPersona/
 ├── hardhat.config.ts             # Hardhat configuration
 ├── package.json                  # Root dependencies
 ├── tsconfig.json                 # TypeScript configuration
-├── .env                          # Environment variables (private keys, API keys)
-├── .gitignore                    # Git ignore rules
+├── .env                          # Environment variables (keep private!)
+├── .gitignore                    # Git exclusion rules
 └── README.md                     # This file
 ```
 
-## 🚀 Getting Started
+## 🚀 Quick Start
 
 ### Prerequisites
 
 - **Node.js**: Version 20 or higher
 - **npm**: Version 7.0.0 or higher
-- **Metamask** or another Web3 wallet
-- **Sepolia ETH**: For testnet deployment and testing
-- **Infura Account**: For Ethereum node access
-- **Etherscan Account**: (Optional) For contract verification
+- **Web3 Wallet**: Metamask or compatible wallet
+- **Testnet ETH**: Sepolia ETH for testing and deployment
+- **Infura Access**: Account for Ethereum node connectivity
+- **Etherscan API**: (Optional) For contract verification
 
-### Installation
+### Installation Steps
 
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/yourusername/ConfidentialPersona.git
-   cd ConfidentialPersona
+   git clone https://github.com/donald-campos542m/Confidential-assessment.git
+   cd Confidential-assessment
    ```
 
 2. **Install root dependencies**
@@ -200,9 +214,9 @@ ConfidentialPersona/
    ETHERSCAN_API_KEY=your_etherscan_api_key_here
    ```
 
-   **⚠️ SECURITY WARNING**: Never commit your `.env` file. The `.gitignore` is configured to exclude it.
+   **⚠️ IMPORTANT**: Never commit your `.env` file. It's excluded via `.gitignore`.
 
-### Compilation
+### Compiling Contracts
 
 Compile smart contracts:
 
@@ -210,22 +224,22 @@ Compile smart contracts:
 npm run compile
 ```
 
-This will:
-- Compile Solidity contracts
-- Generate TypeScript types via TypeChain
-- Create contract artifacts in `artifacts/` directory
+This process:
+- Compiles Solidity contracts
+- Generates TypeScript types via TypeChain
+- Creates contract artifacts in `artifacts/` directory
 
-### Testing
+### Running Tests
 
-#### Local Testing (Mock FHEVM)
+#### Local Testing (FHEVM Simulation)
 
-Run tests on Hardhat network with FHEVM mock:
+Execute tests on Hardhat network with FHEVM mock:
 
 ```bash
 npm test
 ```
 
-This executes all tests in the `test/` directory using a simulated FHE environment.
+This runs all tests in the `test/` directory using a simulated FHE environment.
 
 #### Testnet Testing
 
@@ -235,7 +249,7 @@ Run tests on Sepolia testnet (requires deployed contract):
 npm run test:sepolia
 ```
 
-### Deployment
+### Deployment Instructions
 
 #### Local Deployment
 
@@ -255,7 +269,7 @@ npm run test:sepolia
 
 #### Sepolia Testnet Deployment
 
-1. **Ensure you have Sepolia ETH** in the wallet corresponding to your `PRIVATE_KEY`
+1. **Ensure Sepolia ETH balance** in the wallet matching your `PRIVATE_KEY`
 
 2. **Deploy to Sepolia**
 
@@ -265,13 +279,13 @@ npm run test:sepolia
 
 3. **Initialize contract**
 
-   After deployment, initialize quiz questions on-chain:
+   After deployment, set up assessment questions on-chain:
 
    ```bash
    npx hardhat run scripts/initializeQuestions.ts --network sepolia
    ```
 
-   This sets up 5 questions with 2-4 options each.
+   This configures 5 questions with 2-4 options each.
 
 4. **Verify contract** (optional)
 
@@ -284,8 +298,8 @@ npm run test:sepolia
    Copy the deployed contract address and ABI:
 
    ```bash
-   # Contract address is output after deployment
-   # ABI is located at: deployments/sepolia/ConfidentialPersona.json
+   # Contract address appears after deployment
+   # ABI location: deployments/sepolia/ConfidentialPersona.json
    ```
 
    Update `frontend/src/config/contracts.ts`:
@@ -315,15 +329,15 @@ npm run test:sepolia
 
 4. **Connect wallet**
 
-   Click "Connect Wallet" and select your Ethereum wallet (Metamask, WalletConnect, etc.)
+   Click "Connect Wallet" and choose your Ethereum wallet (Metamask, WalletConnect, etc.)
 
 5. **Switch to Sepolia network**
 
    Ensure your wallet is connected to Sepolia testnet
 
-### Production Build
+### Building for Production
 
-Build optimized frontend for production:
+Create optimized frontend build:
 
 ```bash
 cd frontend
@@ -334,41 +348,41 @@ Build output is in `frontend/dist/` directory. Deploy to:
 - Traditional hosting (Vercel, Netlify, AWS S3)
 - Decentralized hosting (IPFS, Arweave)
 
-## 📖 Usage Guide
+## 📘 User Guide
 
-### For Users
+### For Participants
 
 1. **Connect Wallet**
    - Click "Connect Wallet" button
-   - Select your preferred wallet provider
+   - Choose your preferred wallet provider
    - Approve connection request
-   - Ensure you're on Sepolia network
+   - Ensure Sepolia network is selected
 
-2. **Take the Quiz**
-   - Read each of the 5 personality questions
+2. **Complete Assessment**
+   - Review each of the 5 assessment questions
    - Select your preferred answer (2-4 options per question)
    - Questions cover: social behavior, planning style, problem-solving, organization, decision-making
    - Click "Submit" when all questions are answered
 
 3. **Submission Process**
-   - Your answers are encrypted locally using FHE
-   - A single transaction submits all encrypted answers to blockchain
-   - Confirm the transaction in your wallet
+   - Responses are encrypted locally using FHE
+   - Single transaction submits all encrypted responses to blockchain
+   - Confirm transaction in your wallet
    - Wait for blockchain confirmation (~15 seconds on Sepolia)
 
-4. **View Results**
+4. **Access Results**
    - Navigate to "Results" tab
    - Click "Decrypt My Answers"
    - Sign decryption request in your wallet
-   - Decryption happens locally using your private key
-   - View your personality analysis:
+   - Decryption occurs locally using your private key
+   - View your assessment analysis:
      - **Social**: Introvert vs. Extrovert
      - **Planning**: Planner vs. Flexible
      - **Thinking**: Analytical vs. Empathetic vs. Balanced
 
 ### For Developers
 
-#### Smart Contract API
+#### Smart Contract Interface
 
 **Set Questions (Owner Only)**
 ```solidity
@@ -404,7 +418,7 @@ function getAnswer(address user, uint8 questionId) external view returns (euint8
 function getAnswers(address user, uint8[] calldata questionIds) external view returns (euint8[] memory)
 ```
 
-#### Frontend Integration
+#### Frontend Integration Examples
 
 **Creating Encrypted Input**
 ```typescript
@@ -449,27 +463,27 @@ const result = await instance.userDecrypt(
 );
 ```
 
-## 🧪 Testing Strategy
+## 🧪 Testing Approach
 
-### Contract Tests
+### Smart Contract Testing
 
 **Unit Tests** (`test/ConfidentialPersona.ts`)
-- Question initialization
+- Question configuration
 - Single answer submission
 - Batch answer submission
 - Answer retrieval
-- Encryption/decryption flow
-- Access control (owner functions)
+- Encryption/decryption workflow
+- Access control verification
 
-**Integration Tests**
-- End-to-end user flow
-- Multiple user interactions
-- Edge cases (invalid inputs, overflow, etc.)
+**Integration Testing**
+- End-to-end participant flow
+- Multi-user interactions
+- Edge case handling (invalid inputs, overflow, etc.)
 
-**Coverage Goals**
+**Coverage Objectives**
 - 100% function coverage
 - 95%+ branch coverage
-- All error conditions tested
+- All error paths tested
 
 Run coverage report:
 ```bash
@@ -481,7 +495,7 @@ npm run coverage
 Manual testing checklist:
 - [ ] Wallet connection (multiple providers)
 - [ ] Network switching
-- [ ] Quiz submission (all questions)
+- [ ] Assessment submission (all questions)
 - [ ] Partial submission handling
 - [ ] Transaction confirmation
 - [ ] Result decryption
@@ -489,30 +503,30 @@ Manual testing checklist:
 - [ ] Mobile responsiveness
 - [ ] Loading states
 
-## 🔮 Future Roadmap
+## 🗺️ Development Roadmap
 
-### Phase 1: Enhanced Privacy (Q2 2025)
-- [ ] **Encrypted Quiz Content**: Store question text encrypted on-chain
-- [ ] **Zero-Knowledge Proofs**: Prove personality traits without revealing raw answers
+### Phase 1: Enhanced Privacy Features (Q2 2025)
+- [ ] **Encrypted Question Content**: Store question text encrypted on-chain
+- [ ] **Zero-Knowledge Proofs**: Prove assessment traits without revealing responses
 - [ ] **Selective Disclosure**: Share specific traits without full answer exposure
-- [ ] **Anonymous Submissions**: Submit answers from relayer without linking to wallet
+- [ ] **Anonymous Submissions**: Submit responses via relayer without wallet linkage
 
-### Phase 2: Social Features (Q3 2025)
-- [ ] **Personality Matching**: Find compatible users based on encrypted traits
-- [ ] **Group Analytics**: Aggregate statistics without individual data exposure
-- [ ] **Encrypted Leaderboards**: Compare traits while preserving privacy
-- [ ] **NFT Certificates**: Mint personality trait NFTs as verifiable credentials
+### Phase 2: Social & Analytics (Q3 2025)
+- [ ] **Trait Matching**: Find compatible users based on encrypted traits
+- [ ] **Aggregate Statistics**: Compute analytics without individual data exposure
+- [ ] **Private Leaderboards**: Compare traits while preserving privacy
+- [ ] **NFT Certificates**: Mint trait NFTs as verifiable credentials
 
-### Phase 3: Advanced Analysis (Q4 2025)
-- [ ] **AI-Powered Insights**: Machine learning on encrypted data using FHEVM
-- [ ] **Multi-Dimensional Analysis**: Expand to 16-personality type framework (MBTI-style)
-- [ ] **Temporal Tracking**: Track personality evolution over time
-- [ ] **Comparative Analysis**: Benchmark against anonymized population data
+### Phase 3: Advanced Analytics (Q4 2025)
+- [ ] **ML-Powered Insights**: Machine learning on encrypted data using FHEVM
+- [ ] **Multi-Dimensional Analysis**: Expand to 16-type framework (MBTI-style)
+- [ ] **Temporal Tracking**: Monitor trait evolution over time
+- [ ] **Comparative Analytics**: Benchmark against anonymized population data
 
 ### Phase 4: Platform Expansion (Q1 2026)
-- [ ] **Custom Quiz Builder**: Allow anyone to create encrypted quizzes
-- [ ] **Marketplace**: Trade access to anonymized personality data
-- [ ] **DAO Governance**: Community-controlled quiz library and analysis algorithms
+- [ ] **Custom Assessment Builder**: Enable encrypted assessment creation
+- [ ] **Data Marketplace**: Trade access to anonymized assessment data
+- [ ] **DAO Governance**: Community-controlled assessment library and algorithms
 - [ ] **Cross-Chain Deployment**: Expand to Polygon, Arbitrum, Optimism
 
 ### Phase 5: Enterprise Solutions (Q2 2026)
@@ -521,7 +535,7 @@ Manual testing checklist:
 - [ ] **Healthcare Applications**: Mental health screening with confidentiality
 - [ ] **Government Services**: Citizen surveys with guaranteed anonymity
 
-### Technical Debt & Improvements
+### Technical Improvements
 - [ ] Gas optimization (batch operations, storage patterns)
 - [ ] Frontend unit and integration tests
 - [ ] Accessibility (WCAG 2.1 AA compliance)
@@ -532,14 +546,14 @@ Manual testing checklist:
 - [ ] Mobile native applications (React Native)
 
 ### Research & Innovation
-- [ ] **Homomorphic ML**: Train models on encrypted personality data
+- [ ] **Homomorphic ML**: Train models on encrypted assessment data
 - [ ] **Federated Learning**: Collaborative model training without data sharing
 - [ ] **Quantum-Resistant Encryption**: Future-proof cryptographic upgrades
 - [ ] **Layer 2 Integration**: Reduce costs with zkRollups or Optimistic Rollups
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please follow these guidelines:
+We welcome contributions! Please follow these steps:
 
 1. **Fork the repository**
 2. **Create a feature branch**: `git checkout -b feature/amazing-feature`
@@ -547,14 +561,16 @@ Contributions are welcome! Please follow these guidelines:
 4. **Push to branch**: `git push origin feature/amazing-feature`
 5. **Open a Pull Request**
 
-### Development Guidelines
+### Development Standards
+
 - Write tests for all new features
 - Follow existing code style (enforced by ESLint/Prettier)
 - Update documentation for API changes
 - Use conventional commits for clear history
 - Add comments for complex cryptographic operations
 
-### Code of Conduct
+### Community Guidelines
+
 - Be respectful and inclusive
 - Focus on constructive feedback
 - Prioritize user privacy and security
@@ -564,7 +580,7 @@ Contributions are welcome! Please follow these guidelines:
 
 This project is licensed under the **BSD-3-Clause-Clear License**.
 
-Key points:
+License terms:
 - ✅ Commercial use allowed
 - ✅ Modification allowed
 - ✅ Distribution allowed
@@ -572,11 +588,11 @@ Key points:
 - ❌ No patent grant
 - ❌ No trademark grant
 
-See the [LICENSE](LICENSE) file for full details.
+See the [LICENSE](LICENSE) file for complete details.
 
 ## 🔐 Security
 
-### Reporting Vulnerabilities
+### Vulnerability Reporting
 
 If you discover a security vulnerability, please **do not** open a public issue. Instead:
 
@@ -584,7 +600,7 @@ If you discover a security vulnerability, please **do not** open a public issue.
 2. Provide steps to reproduce
 3. Allow 90 days for patch before public disclosure
 
-### Security Best Practices
+### Security Practices
 
 **Smart Contracts**
 - Audited by [Audit Firm Name] (coming soon)
@@ -605,22 +621,25 @@ If you discover a security vulnerability, please **do not** open a public issue.
 - Infura endpoints rate-limited
 - Decryption happens client-side only
 
-## 🆘 Support & Resources
+## 📚 Documentation & Resources
 
-### Documentation
+### Technical Documentation
+
 - **FHEVM Documentation**: [https://docs.zama.ai/fhevm](https://docs.zama.ai/fhevm)
 - **Hardhat Guides**: [https://hardhat.org/getting-started](https://hardhat.org/getting-started)
 - **Wagmi Documentation**: [https://wagmi.sh](https://wagmi.sh)
 - **Viem Documentation**: [https://viem.sh](https://viem.sh)
 
-### Community
-- **GitHub Issues**: [Report bugs or request features](https://github.com/yourusername/ConfidentialPersona/issues)
-- **GitHub Discussions**: Ask questions and share ideas
+### Community Resources
+
+- **GitHub Issues**: [Report bugs or request features](https://github.com/donald-campos542m/Confidential-assessment/issues)
+- **GitHub Discussions**: [Ask questions and share ideas](https://github.com/donald-campos542m/Confidential-assessment/discussions)
 - **Zama Discord**: [https://discord.gg/zama](https://discord.gg/zama) - FHE community
 - **Twitter**: [@YourHandle] - Project updates
 
 ### Additional Resources
-- **Example Deployment**: [https://confidentialpersona.app](https://confidentialpersona.app) (coming soon)
+
+- **Example Deployment**: [https://confidentialassessment.app](https://confidentialassessment.app) (coming soon)
 - **Video Tutorial**: [YouTube walkthrough] (coming soon)
 - **Technical Blog**: [Medium articles explaining architecture] (coming soon)
 
@@ -641,6 +660,7 @@ If you discover a security vulnerability, please **do not** open a public issue.
 - **Mainnet Launch**: TBD (pending audit)
 
 ### Deployment Status
+
 - ✅ Smart Contracts: Deployed on Sepolia
 - ✅ Frontend: Deployed on [hosting platform]
 - ⏳ Mainnet: Awaiting security audit
