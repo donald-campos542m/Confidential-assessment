@@ -181,8 +181,8 @@ ConfidentialPersona/
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/donald-campos542m/Confidential-assessment.git
-   cd Confidential-assessment
+   git clone <your-repository-url>
+   cd ConfidentialPersona
    ```
 
 2. **Install root dependencies**
@@ -607,8 +607,6 @@ If you discover a security vulnerability, please **do not** open a public issue.
 
 ### Community Resources
 
-- **GitHub Issues**: [Report bugs or request features](https://github.com/donald-campos542m/Confidential-assessment/issues)
-- **GitHub Discussions**: [Ask questions and share ideas](https://github.com/donald-campos542m/Confidential-assessment/discussions)
 - **Zama Discord**: [https://discord.gg/zama](https://discord.gg/zama) - FHE community
 - **Twitter**: [@YourHandle] - Project updates
 
@@ -624,7 +622,6 @@ If you discover a security vulnerability, please **do not** open a public issue.
 - **Hardhat Team**: For the excellent development framework
 - **WalletConnect & RainbowKit**: For seamless wallet integration
 - **Ethereum Community**: For building the decentralized web
-- **Contributors**: Everyone who helps improve this project
 
 ## 📊 Project Status
 
