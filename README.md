@@ -551,31 +551,6 @@ Manual testing checklist:
 - [ ] **Quantum-Resistant Encryption**: Future-proof cryptographic upgrades
 - [ ] **Layer 2 Integration**: Reduce costs with zkRollups or Optimistic Rollups
 
-## 🤝 Contributing
-
-We welcome contributions! Please follow these steps:
-
-1. **Fork the repository**
-2. **Create a feature branch**: `git checkout -b feature/amazing-feature`
-3. **Commit changes**: `git commit -m 'Add amazing feature'`
-4. **Push to branch**: `git push origin feature/amazing-feature`
-5. **Open a Pull Request**
-
-### Development Standards
-
-- Write tests for all new features
-- Follow existing code style (enforced by ESLint/Prettier)
-- Update documentation for API changes
-- Use conventional commits for clear history
-- Add comments for complex cryptographic operations
-
-### Community Guidelines
-
-- Be respectful and inclusive
-- Focus on constructive feedback
-- Prioritize user privacy and security
-- Report vulnerabilities privately to maintainers
-
 ## 📄 License
 
 This project is licensed under the **BSD-3-Clause-Clear License**.
