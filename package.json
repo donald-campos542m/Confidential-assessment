@@ -1,16 +1,16 @@
 {
-  "name": "fhevm-hardhat-template",
-  "description": "Hardhat-based template for developing FHEVM Solidity smart contracts",
+  "name": "confidential-assessment",
+  "description": "A blockchain-powered evaluation platform that leverages Fully Homomorphic Encryption (FHE) to enable private and secure assessments",
   "version": "0.1.0",
   "engines": {
     "node": ">=20",
     "npm": ">=7.0.0"
   },
   "license": "BSD-3-Clause-Clear",
-  "homepage": "https://github.com/zama-ai/fhevm-hardhat-template/README.md",
+  "homepage": "https://github.com/donald-campos542m/Confidential-assessment#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/zama-ai/fhevm-hardhat-template.git"
+    "url": "git+https://github.com/donald-campos542m/Confidential-assessment.git"
   },
   "keywords": [
     "fhevm",
